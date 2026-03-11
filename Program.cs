@@ -65,6 +65,18 @@
 //    }
 //}
 
+//task 5
+// bool IsPrime(int number)
+// {
+//      int cnt = 0;
+//     for (int i = number; i >= 1; i--)
+//     {
+//         if ( number % i == 0 ) cnt++;
+//     }
+//     if (cnt>2) return true;
+//     return false;
+// } 
+// System.Console.WriteLine(IsPrime(7));
 
 
 //task6
